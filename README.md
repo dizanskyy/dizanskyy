@@ -34,7 +34,8 @@ I enjoy writing clean code, exploring new tools and building projects with Go.
 
 ### 📫 Connect with me
 
-Feel free to explore my repositories and follow my journey!
+discord: diza66
+telegram: @kupni
 
 ---
 
