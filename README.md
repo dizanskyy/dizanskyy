@@ -4,7 +4,7 @@
 
 ### 💻 Junior Go Developer
 
-I'm Daniil, 16 years old, a Junior Go Developer passionate about backend development and learning new technologies.
+I'm Daniil, 18years old, a Junior Go/node.js/c# Developer passionate about backend development and learning new technologies.
 
 I enjoy writing clean code, exploring new tools and building projects with Go.
 
@@ -12,7 +12,7 @@ I enjoy writing clean code, exploring new tools and building projects with Go.
 
 ### 🚀 About Me
 
-- 👨‍💻 16 years old
+- 👨‍💻 18 years old
 - 🐹 Junior Go Developer
 - 🌱 Currently improving my Go skills
 - ⚡ Interested in Backend Development
